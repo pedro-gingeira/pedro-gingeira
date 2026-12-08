@@ -15,9 +15,9 @@ VEX is a management system for Mercado Livre and Shopee sellers: orders, stock, 
 | | |
 |---|---|
 | First commit | Jul 2026 |
-| Commits | **1,301** |
-| Co-authored with AI (Claude Code) | **1,164** (89%) |
-| Automated tests | **6,270** |
+| Commits | **1,303** |
+| Co-authored with AI (Claude Code) | **1,166** (89%) |
+| Automated tests | **6,319** |
 | Database migrations | **104** |
 | Marketplaces in production | **2** (Mercado Livre, Shopee) · 3 more in progress |
 
